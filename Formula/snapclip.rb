@@ -1,9 +1,9 @@
 class Snapclip < Formula
   desc "Copy macOS screenshots to the clipboard, Desktop, and a floating preview"
   homepage "https://github.com/aklkbqx/snapclip"
-  version "0.1.0"
-  url "https://github.com/aklkbqx/snapclip/releases/download/v0.1.0/snapclip_0.1.0_darwin_universal.tar.gz"
-  sha256 "3591bae2e6fb5742a53bce5b0253f08a873a613f89623541b6d09d19a1958fa5"
+  version "0.2.0"
+  url "https://github.com/aklkbqx/snapclip/releases/download/v0.2.0/snapclip_0.2.0_darwin_universal.tar.gz"
+  sha256 "fb30759a3c331c6fa0707b36e8afab7f9f191eb09ceb9509dc312ce0037be70e"
   license "MIT"
 
   depends_on macos: :sonoma
@@ -20,6 +20,6 @@ class Snapclip < Formula
   end
 
   test do
-    assert_match "0.1.0", shell_output("#{bin}/snapclip version")
+    assert_match "0.2.0", shell_output("#{bin}/snapclip version")
   end
 end
